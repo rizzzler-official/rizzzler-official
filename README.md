@@ -4,7 +4,7 @@
 
 Welcome to the official GitHub profile of **Rizzzler** — a digital platform built to bring links, projects, tools, and online presence together in one simple space.
 
-🌐 **Website:** [rizzzler.work.gd](https://www.rizzzler.work.gd/)
+🌐 **Website:** [www.rizzzler.work.gd](https://www.rizzzler.work.gd/)
 
 ---
 
